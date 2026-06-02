@@ -1,0 +1,6 @@
+birthYear = int(input("Enter your birth Year [2000, 1980 etc]: "))
+current_year = int(input("Enter the current year: "))
+
+approx_age = current_year - birthYear
+
+print(f"AGE: ~{approx_age} years")
